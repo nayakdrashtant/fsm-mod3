@@ -1,4 +1,3 @@
-````md
 # FSM Modulo Three – Advanced Version
 
 ## Overview
@@ -53,7 +52,7 @@ Install dependencies:
 
 ```bash
 composer install
-````
+```
 
 Run the test suite:
 
